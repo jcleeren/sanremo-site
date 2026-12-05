@@ -139,6 +139,13 @@ margin-top:2.75rem;padding:2rem 0 3.5rem;border-top:1px solid var(--rule);
 .contact{padding-top:3rem;padding-bottom:4rem}
 .contact .lines{display:grid;gap:.55rem;font-size:1.05rem;margin-top:1.25rem}
 .contact .lines span{color:var(--ink-soft);font-size:.93rem;display:block}
+.masthead nav a.li{display:inline-flex;align-items:center;color:var(--ink-soft)}
+.masthead nav a.li:hover{color:var(--accent)}
+.contact .lines a.li-btn{display:inline-flex;align-items:center;gap:.6rem;justify-self:start;background:#0a66c2;color:#fff;border:0;padding:.6rem 1rem;border-radius:3px;font-size:.95rem;font-weight:600}
+.contact .lines a.li-btn span{color:inherit;font-size:inherit;display:inline}
+.contact .lines a.li-btn:hover{background:#004182;color:#fff}
+.contact .lines a.li-btn.alt{background:#fff;color:#0a66c2;border:1px solid #0a66c2}
+.contact .lines a.li-btn.alt:hover{background:#0a66c2;color:#fff}
 .contact .grid{display:grid;grid-template-columns:1fr 17rem;gap:4rem;align-items:start}
 .contact .intro{max-width:var(--measure);margin:0 0 1.5rem}
 form.ask{display:grid;gap:1rem}
@@ -200,6 +207,7 @@ body{font-size:16px}
 .row{padding:1.85rem 0}
 .formed .item{grid-template-columns:1fr;gap:.4rem}
 .masthead .wrap{flex-direction:column;align-items:flex-start;gap:.6rem}
+.masthead nav a.li{display:none}
 }
 </style>
 </head>
@@ -208,7 +216,7 @@ body{font-size:16px}
 <header class="masthead">
 <div class="wrap">
 <a class="mark" href="/"><img src="/assets/srg-logo.png" alt="SanRemo Group" width="596" height="235"></a>
-<nav><a href="#what-i-do">What I do</a><a href="#missions">Credentials</a><a href="#insights">Publications</a><a href="#contact">Get in touch</a></nav>
+<nav><a href="#what-i-do">What I do</a><a href="#missions">Credentials</a><a href="#insights">Publications</a><a href="#contact">Get in touch</a><a class="li" href="https://www.linkedin.com/in/jancleeren/" aria-label="Jan Cleeren on LinkedIn" title="Jan Cleeren on LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></nav>
 </div>
 </header>
 
@@ -483,8 +491,8 @@ body{font-size:16px}
 </div>
 <div class="lines">
 <a href="mailto:jan.cleeren@sanremo-group.com">jan.cleeren@sanremo-group.com</a>
-<a href="https://www.linkedin.com/in/jancleeren">linkedin.com/in/jancleeren</a>
-<a href="https://www.linkedin.com/company/sanremo-group/">linkedin.com/company/sanremo-group</a>
+<a class="li-btn" href="https://www.linkedin.com/in/jancleeren/"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Jan Cleeren on LinkedIn</span></a>
+<a class="li-btn alt" href="https://www.linkedin.com/company/sanremo-group/"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Follow SanRemo Group</span></a>
 <span>Brussels &amp; Dubai</span>
 </div>
 </div>
