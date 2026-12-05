@@ -139,6 +139,33 @@ margin-top:2.75rem;padding:2rem 0 3.5rem;border-top:1px solid var(--rule);
 .contact{padding-top:3rem;padding-bottom:4rem}
 .contact .lines{display:grid;gap:.55rem;font-size:1.05rem;margin-top:1.25rem}
 .contact .lines span{color:var(--ink-soft);font-size:.93rem;display:block}
+.contact .grid{display:grid;grid-template-columns:1fr 17rem;gap:4rem;align-items:start}
+.contact .intro{max-width:var(--measure);margin:0 0 1.5rem}
+form.ask{display:grid;gap:1rem}
+form.ask .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form.ask label{display:grid;gap:.3rem;font-size:.88rem;font-weight:600}
+form.ask .opt{font-weight:400;color:var(--ink-soft)}
+form.ask input[type=text],form.ask input[type=email],form.ask textarea{font:inherit;font-weight:400;font-size:1rem;padding:.65rem .75rem;border:1px solid #b9c4cc;border-radius:3px;background:#fff;color:var(--ink);width:100%}
+form.ask textarea{min-height:7rem;resize:vertical}
+form.ask input:focus,form.ask textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+form.ask fieldset{border:0;margin:0;padding:0}
+form.ask legend{font-size:.88rem;font-weight:600;padding:0;margin-bottom:.5rem}
+form.ask .topics{display:grid;grid-template-columns:1fr 1fr;gap:.45rem 1.5rem}
+form.ask .check{display:flex;gap:.55rem;align-items:flex-start;font-weight:400;font-size:.93rem;line-height:1.4}
+form.ask .check input{margin-top:.2rem;accent-color:var(--ink)}
+form.ask button{justify-self:start;font:inherit;font-weight:600;font-size:1rem;background:var(--ink);color:#fff;border:0;padding:.75rem 1.3rem;border-radius:3px;cursor:pointer}
+form.ask button:hover{background:var(--accent)}
+form.ask button[disabled]{opacity:.6;cursor:wait}
+.contact .small{font-size:.86rem;color:var(--ink-soft);margin:0}
+.contact .err{color:var(--accent);font-size:.9rem;margin:0;min-height:1.2em}
+.contact .done{display:none}
+.contact .done.show{display:block}
+.contact .done h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.4rem;font-weight:500;margin:0 0 .6rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (max-width:46rem){
+.contact .grid{grid-template-columns:1fr;gap:2.5rem}
+form.ask .two,form.ask .topics{grid-template-columns:1fr}
+}
 footer{border-top:1px solid var(--rule);font-size:.85rem;color:var(--ink-soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.4rem;padding-bottom:1.4rem}
 
@@ -417,12 +444,49 @@ body{font-size:16px}
 <section id="contact">
 <div class="wrap contact">
 <div class="section-head"><h2>Contact</h2></div>
-<p>Available for permanent and interim commercial leadership roles in Belgium, Europe and the Gulf.</p>
+<div class="grid">
+<div>
+<p class="intro">If one of these questions is on your management agenda, leave your details and select the subjects you would like to discuss. I will reply personally, usually within two working days.</p>
+<form class="ask" id="ask" novalidate>
+<div class="two">
+<label>First name<input type="text" name="firstname" autocomplete="given-name" required></label>
+<label>Last name<input type="text" name="lastname" autocomplete="family-name" required></label>
+</div>
+<label>Work email<input type="email" name="email" autocomplete="email" required></label>
+<div class="two">
+<label>Company<input type="text" name="company" autocomplete="organization" required></label>
+<label><span>Job title <span class="opt">(optional)</span></span><input type="text" name="jobtitle" autocomplete="organization-title"></label>
+</div>
+<fieldset>
+<legend>Subjects you would like to discuss</legend>
+<div class="topics">
+<label class="check"><input type="checkbox" name="topic" value="Sales governance and method">Sales governance and method</label>
+<label class="check"><input type="checkbox" name="topic" value="Sales organisation design">Sales organisation design</label>
+<label class="check"><input type="checkbox" name="topic" value="Commercial due diligence">Commercial due diligence</label>
+<label class="check"><input type="checkbox" name="topic" value="Proposition development and market entry">Proposition development and market entry</label>
+<label class="check"><input type="checkbox" name="topic" value="Major-deal steering or a specific pursuit">Major-deal steering or a specific pursuit</label>
+<label class="check"><input type="checkbox" name="topic" value="Pricing and contracting AI savings">Pricing and contracting AI savings</label>
+<label class="check"><input type="checkbox" name="topic" value="One of the white papers">One of the white papers</label>
+<label class="check"><input type="checkbox" name="topic" value="Another subject">Another subject</label>
+</div>
+</fieldset>
+<label><span>Your question or situation <span class="opt">(optional)</span></span><textarea name="message" rows="4"></textarea></label>
+<label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit">Send</button>
+<p class="err" id="ask-err" role="alert"></p>
+<p class="small">I use these details only to reply to your request and to follow up on it. See the <a href="/privacy/">privacy notice</a>.</p>
+</form>
+<div class="done" id="ask-done" role="status">
+<h3>Thank you</h3>
+<p>Your request has been received. I will reply personally, usually within two working days.</p>
+</div>
+</div>
 <div class="lines">
 <a href="mailto:jan.cleeren@sanremo-group.com">jan.cleeren@sanremo-group.com</a>
 <a href="https://www.linkedin.com/in/jancleeren">linkedin.com/in/jancleeren</a>
 <a href="https://www.linkedin.com/company/sanremo-group/">linkedin.com/company/sanremo-group</a>
 <span>Brussels &amp; Dubai</span>
+</div>
 </div>
 </div>
 </section>
@@ -432,9 +496,40 @@ body{font-size:16px}
 <footer>
 <div class="wrap">
 <span>SanRemo Group — the independent practice of Jan Cleeren</span>
-<span>&copy; 2026</span>
+<span><a href="/privacy/">Privacy</a> · &copy; 2026</span>
 </div>
 </footer>
 
+<script>
+(function(){
+  // HubSpot form "Website contact request" (portal 149693705, EU data centre)
+  var PORTAL="149693705", FORM="REPLACE-WITH-HUBSPOT-FORM-ID";
+  var form=document.getElementById("ask"), done=document.getElementById("ask-done"), err=document.getElementById("ask-err");
+  form.addEventListener("submit", function(ev){
+    ev.preventDefault(); err.textContent="";
+    if (form.website.value) return;              // spam trap
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var topics=[].slice.call(form.querySelectorAll('input[name="topic"]:checked')).map(function(c){return c.value;});
+    var text=form.message.value.trim();
+    var message=(topics.length ? "Subjects: "+topics.join("; ") : "Subjects: none selected")+(text ? "\n\n"+text : "");
+    var btn=form.querySelector("button"); btn.disabled=true; btn.textContent="Sending…";
+    var fields=[
+      {name:"firstname", value:form.firstname.value.trim()},
+      {name:"lastname",  value:form.lastname.value.trim()},
+      {name:"email",     value:form.email.value.trim()},
+      {name:"company",   value:form.company.value.trim()},
+      {name:"jobtitle",  value:form.jobtitle.value.trim()},
+      {name:"message",   value:message}
+    ];
+    var body={fields:fields, context:{pageUri:location.href, pageName:document.title}};
+    fetch("https://api-eu1.hsforms.com/submissions/v3/integration/submit/"+PORTAL+"/"+FORM,
+      {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)})
+    .then(function(r){ if(!r.ok) return r.text().then(function(t){ throw new Error(t); }); })
+    .then(function(){ form.style.display="none"; done.classList.add("show"); })
+    .catch(function(){ btn.disabled=false; btn.textContent="Send";
+      err.textContent="Your request could not be sent. Please try again, or write to jan.cleeren@sanremo-group.com."; });
+  });
+})();
+</script>
 </body>
 </html>
