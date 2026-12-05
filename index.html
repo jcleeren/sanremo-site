@@ -502,30 +502,32 @@ body{font-size:16px}
 
 <script>
 (function(){
-  // HubSpot form "Website contact request" (portal 149693705, EU data centre)
-  var PORTAL="149693705", FORM="REPLACE-WITH-HUBSPOT-FORM-ID";
+  // Enquiries are delivered by email through Web3Forms (web3forms.com). The access key is public by design.
+  var KEY="REPLACE-WITH-WEB3FORMS-ACCESS-KEY";
   var form=document.getElementById("ask"), done=document.getElementById("ask-done"), err=document.getElementById("ask-err");
   form.addEventListener("submit", function(ev){
     ev.preventDefault(); err.textContent="";
     if (form.website.value) return;              // spam trap
     if (!form.checkValidity()) { form.reportValidity(); return; }
     var topics=[].slice.call(form.querySelectorAll('input[name="topic"]:checked')).map(function(c){return c.value;});
-    var text=form.message.value.trim();
-    var message=(topics.length ? "Subjects: "+topics.join("; ") : "Subjects: none selected")+(text ? "\n\n"+text : "");
+    var name=form.firstname.value.trim()+" "+form.lastname.value.trim();
+    var company=form.company.value.trim();
     var btn=form.querySelector("button"); btn.disabled=true; btn.textContent="Sending…";
-    var fields=[
-      {name:"firstname", value:form.firstname.value.trim()},
-      {name:"lastname",  value:form.lastname.value.trim()},
-      {name:"email",     value:form.email.value.trim()},
-      {name:"company",   value:form.company.value.trim()},
-      {name:"jobtitle",  value:form.jobtitle.value.trim()},
-      {name:"message",   value:message}
-    ];
-    var body={fields:fields, context:{pageUri:location.href, pageName:document.title}};
-    fetch("https://api-eu1.hsforms.com/submissions/v3/integration/submit/"+PORTAL+"/"+FORM,
-      {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)})
-    .then(function(r){ if(!r.ok) return r.text().then(function(t){ throw new Error(t); }); })
-    .then(function(){ form.style.display="none"; done.classList.add("show"); })
+    var body={
+      access_key:KEY,
+      subject:"Website enquiry: "+name+", "+company,
+      from_name:"sanremo-group.com",
+      "Name":name,
+      email:form.email.value.trim(),
+      "Company":company,
+      "Job title":form.jobtitle.value.trim()||"(not given)",
+      "Subjects":topics.length ? topics.join("; ") : "(none selected)",
+      "Message":form.message.value.trim()||"(none)"
+    };
+    fetch("https://api.web3forms.com/submit",
+      {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(body)})
+    .then(function(r){ return r.json(); })
+    .then(function(j){ if(!j.success) throw new Error(j.message); form.style.display="none"; done.classList.add("show"); })
     .catch(function(){ btn.disabled=false; btn.textContent="Send";
       err.textContent="Your request could not be sent. Please try again, or write to jan.cleeren@sanremo-group.com."; });
   });
