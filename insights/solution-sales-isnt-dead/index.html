@@ -1,6 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!doctype html>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Solution Sales Isn’t Dead. It’s Just Not Enough. — SanRemo Group</title>
@@ -15,8 +14,8 @@
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;450;600&family=IBM+Plex+Serif:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;450;600&amp;family=IBM+Plex+Serif:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 :root{
 --ink:#14202b;
@@ -56,64 +55,6 @@ gap:1.5rem;padding-top:1.6rem;padding-bottom:1.3rem;
 .masthead nav{font-size:.93rem;color:var(--ink-soft);display:flex;gap:1.4rem;flex-wrap:wrap}
 .masthead nav a{border:0;color:var(--ink-soft)}
 
-/* ---------- hero ---------- */
-.hero{padding-top:5.5rem;padding-bottom:4.25rem}
-.hero h1{
-font-family:"IBM Plex Serif",Georgia,serif;
-font-weight:500;
-font-size:clamp(2.15rem,5.2vw,3.35rem);
-line-height:1.14;
-letter-spacing:-.022em;
-margin:0 0 1.9rem;
-max-width:20ch;
-}
-.hero p{max-width:var(--measure);margin:0 0 1.05rem;color:var(--ink-soft)}
-.hero p.lead{color:var(--ink);font-size:1.1rem}
-
-/* ---------- shared two-column rows ---------- */
-section{border-top:1px solid var(--rule)}
-.section-head{padding:2.75rem 0 .25rem}
-.section-head h2{
-font-size:.95rem;font-weight:600;margin:0;letter-spacing:.01em;color:var(--accent);
-}
-.row{
-display:grid;
-grid-template-columns:15rem 1fr;
-gap:2.5rem;
-padding:2.25rem 0;
-border-top:1px solid var(--rule-soft);
-}
-.row:first-of-type{border-top:0}
-.row h3{
-font-family:"IBM Plex Serif",Georgia,serif;
-font-size:1.3rem;font-weight:500;line-height:1.25;letter-spacing:-.012em;
-margin:0;
-}
-.row .meta{font-size:.88rem;color:var(--ink-soft);margin-top:.5rem}
-.row p{margin:0 0 .9rem;max-width:var(--measure)}
-.row p:last-child{margin-bottom:0}
-.row .detail{font-size:.93rem;color:var(--ink-soft)}
-
-/* ---------- record ---------- */
-.record{background:var(--band)}
-.record dl{margin:0;padding:1.25rem 0 3rem}
-.record .item{
-display:grid;grid-template-columns:9rem 1fr;gap:2rem;
-padding:1.05rem 0;border-top:1px solid var(--rule);
-align-items:baseline;
-}
-.record dt{
-font-family:"IBM Plex Serif",Georgia,serif;
-font-size:1.22rem;font-weight:600;letter-spacing:-.01em;
-}
-.record dd{margin:0;max-width:var(--measure)}
-.record dd .where{display:block;font-size:.87rem;color:var(--ink-soft);margin-top:.2rem}
-
-/* ---------- about + contact ---------- */
-.about .row p{max-width:var(--measure)}
-.contact{padding-top:3rem;padding-bottom:4rem}
-.contact .lines{display:grid;gap:.55rem;font-size:1.05rem;margin-top:1.25rem}
-.contact .lines span{color:var(--ink-soft);font-size:.93rem;display:block}
 footer{border-top:1px solid var(--rule);font-size:.85rem;color:var(--ink-soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.4rem;padding-bottom:1.4rem}
 
@@ -129,15 +70,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
 .part h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.6rem;font-weight:500;line-height:1.25;letter-spacing:-.012em;margin:0 0 1.1rem}
 .part .body{max-width:38rem}
 .part p{margin:0 0 1.05rem}
+.part p:not(.label),.part li{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 .part .label{font-size:.95rem;font-weight:600;color:var(--accent);margin:0 0 .8rem;letter-spacing:.01em}
-figure.diagram{margin:1.6rem 0 0;padding:1rem;border:1px solid var(--rule-soft);background:#fff;max-width:46rem}
-figure.diagram img{display:block;width:100%;height:auto}
 .tablewrap{margin:1.4rem 0 1.4rem;max-width:46rem}
 table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.45}
 th,td{text-align:left;vertical-align:top;padding:.75rem .85rem;border-top:1px solid var(--rule)}
 th{font-weight:600;background:var(--band);border-top:0}
 td:first-child{font-weight:600;width:42%}
+table.figures td:not(:first-child),table.figures th:not(:first-child){text-align:right;white-space:nowrap}
 .note{font-size:1.02rem;max-width:38rem}
+table.ba td:first-child{width:34%}
+table.ba th:nth-child(n+2),table.ba td:nth-child(n+2){white-space:nowrap}
+table.ba tr.sum td{border-top:2px solid var(--ink);font-weight:600}
+table.ba tr.sum td:last-child{color:var(--accent)}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem;margin:1.5rem 0 1.6rem;max-width:46rem}
+.figs div{border-top:2px solid var(--ink);padding-top:.75rem}
+.figs span{display:block;font-size:.9rem;font-weight:600;color:var(--ink-soft);margin-bottom:.25rem}
+.figs strong{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-weight:500;font-size:1.65rem;line-height:1.2;letter-spacing:-.012em}
 
 /* ---------- download gate ---------- */
 .gate{background:var(--band);border-top:1px solid var(--rule)}
@@ -151,33 +100,57 @@ form.dl .two{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
 form.dl label{display:grid;gap:.3rem;font-size:.88rem;font-weight:600}
 form.dl input[type=text],form.dl input[type=email]{font:inherit;font-weight:400;font-size:1rem;padding:.65rem .75rem;border:1px solid #b9c4cc;border-radius:3px;background:#fff;color:var(--ink);width:100%}
 form.dl input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
-form.dl .check{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--ink-soft)}
-form.dl .check input{margin-top:.25rem}
 form.dl button{justify-self:start;font:inherit;font-weight:600;font-size:1rem;background:var(--ink);color:#fff;border:0;padding:.75rem 1.3rem;border-radius:3px;cursor:pointer}
 form.dl button:hover{background:var(--accent)}
 form.dl button[disabled]{opacity:.6;cursor:wait}
 .err{color:var(--accent);font-size:.9rem;margin:0;min-height:1.2em}
+.part ul.points{margin:0 0 1.2rem;padding-left:1.1rem}
+.part ul.points li{margin:0 0 .7rem}
+.part h2.rel{font-size:1.35rem;margin:.2rem 0 .3rem}
+.part h2.rel a{color:inherit;text-decoration:none}
+.part h2.rel a:hover{color:var(--accent)}
+.part p.relsub{font-style:italic;color:var(--ink-soft);text-align:left}
+.part a.more{font-weight:600}
+table.ba tr.pct td{font-weight:400;color:var(--ink-soft);border-top:1px solid var(--rule)}
 .getbox{align-self:start}
 .getbox .jump{margin:0 0 .8rem}
 .done{display:none}
 .done.show{display:block}
 .done a.jump{margin:.4rem 0 1rem}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.part.light{background:var(--band)}
+.part h2.argument{font-size:1.6rem;line-height:1.35;max-width:44rem;margin:0 0 1.2rem}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:0 2.25rem;margin-top:1.2rem}
+.topic{border-top:1px solid var(--rule);padding:.95rem 0;font-size:.98rem;line-height:1.55}
+.topic b{display:block;font-weight:600;font-size:1.02rem;margin-bottom:.2rem}
+.topic b span{color:var(--accent);font-size:.82rem;margin-right:.55rem}
+.part p.quote{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.45;font-weight:500;letter-spacing:-.01em;max-width:44rem;margin:0 0 1.5rem;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--accent);text-align:left;-webkit-hyphens:manual;hyphens:manual}
+.part p.small{font-size:.86rem;color:var(--ink-soft);margin:.7rem 0 0;text-align:left}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:2.25rem;margin-top:.4rem}
+.related h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.3rem;font-weight:500;line-height:1.25;letter-spacing:-.01em;margin:0 0 .45rem}
+.related h3 a{border:0}
+.related p{font-size:.93rem;text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important;margin:0 0 .6rem}
+.related p.sub{font-style:italic;color:var(--ink-soft)}
+.related a.more{font-weight:600;font-size:.93rem}
 
 @media (max-width:46rem){
+.topics,.related{grid-template-columns:1fr}
+.part p:not(.label),.part li{text-align:left;-webkit-hyphens:manual;hyphens:manual}
+table.ba{font-size:.8rem;line-height:1.35}
+table.ba th,table.ba td{padding:.55rem .3rem}
+table.ba td:first-child{width:30%}
+table.ba th:nth-child(n+2),table.ba td:nth-child(n+2){white-space:nowrap}
 .article-head{padding-top:3rem;padding-bottom:2rem}
-figure.diagram{padding:.5rem}
 .gate .wrap{grid-template-columns:1fr;gap:1.75rem}
 form.dl .two{grid-template-columns:1fr}
-thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-table,tbody,tr,td{display:block}
-tr{border-top:1px solid var(--rule);padding:.6rem 0}
-td{border:0;padding:.3rem 0;width:auto!important}
-td::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:600;color:var(--ink-soft);letter-spacing:.02em}
+.figs{grid-template-columns:1fr;gap:1.1rem}
+table:not(.ba) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+table:not(.ba),table:not(.ba) tbody,table:not(.ba) tr,table:not(.ba) td{display:block}
+table:not(.ba) tr{border-top:1px solid var(--rule);padding:.6rem 0}
+table:not(.ba) td{border:0;padding:.3rem 0;width:auto!important}
+table.figures:not(.ba) td:not(:first-child){text-align:left}
+table:not(.ba) td::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:600;color:var(--ink-soft);letter-spacing:.02em}
 body{font-size:16px}
-.hero{padding-top:3.5rem;padding-bottom:2.75rem}
-.row,.record .item{grid-template-columns:1fr;gap:.9rem}
-.row{padding:1.85rem 0}
 .masthead .wrap{flex-direction:column;align-items:flex-start;gap:.6rem}
 }
 </style>
@@ -193,58 +166,47 @@ body{font-size:16px}
 
 <main>
 <div class="wrap article-head">
-<p class="kicker">The Evolution of Selling · White paper</p>
+<p class="kicker">White paper · The Evolution of Selling</p>
 <h1>Solution Sales Isn’t Dead. It’s Just Not Enough.</h1>
 <p class="dek">Seller skill no longer wins major deals on its own.</p>
 <p class="byline">Jan Cleeren · November 2026 · 6 pages</p>
-<a class="jump" href="Solution%20Sales%20Isnt%20Dead.pdf">Download the full paper (PDF)</a>
+<a class="jump" href="Solution%20Sales%20Isnt%20Dead.pdf">↓ &nbsp; Download the full paper (PDF)</a>
 </div>
-
-<section class="part">
-<div class="wrap"><div class="body">
-<p class="label">Executive summary</p>
-<p>In IT services, seller skill is no longer enough to win major deals. The binding constraint is whether management can see and steer the client’s decision while it is still being formed. Most firms cannot.</p>
-<p>Fifty years of method have each added a question the seller must be able to answer, from “what does our product do?” to “how will this client decide, and who must agree?” The skills are well documented and widely trained. Yet buyers now do most of the work without suppliers, increasingly with AI, and often with a hyperscaler or sourcing adviser shaping the decision first. Deals are lost less to competitors than to indecision, and AI is changing the size and the pricing of the deals themselves.</p>
-<p>None of that is fixed by training alone. It is fixed by how leaders steer their major deals: choosing early which deals to shape, reviewing them at a few decisive moments, and judging progress by what the client has done rather than what the seller has said.</p>
-</div></div>
-</section>
-
-<section class="part">
-<div class="wrap">
-<h2>Fifty years in five questions</h2>
-<div class="body"><p>Each era of selling added a question without retiring the previous one. What changed each time was where the decisive conversation took place.</p></div>
-<figure class="diagram"><img src="five-questions.png" width="1520" height="888" alt="Five phases of selling, each adding a question the seller must be able to answer: 1 Features and functions, what does the product do; 2 Solution selling, what problem does it solve for this client; 3 Value selling, what is it worth to this client’s business; 4 Insight and Challenger, what should this client be thinking about; 5 Orchestrating the decision, how will this client decide, and who must agree."></figure>
-</div>
-</section>
-
-<section class="part">
-<div class="wrap">
-<h2>Six questions for sales leaders</h2>
-<div class="body"><p>Answer them for your largest open deals and your largest renewals.</p></div>
-<div class="tablewrap"><table><thead><tr><th>Question</th><th>What good looks like</th><th>Warning sign</th></tr></thead><tbody><tr><td data-label="Question">Did we know about this deal before the client wrote its requirements?</td><td data-label="What good looks like">Most major deals were known and influenced early</td><td data-label="Warning sign">You first heard of it when the RFP arrived</td></tr><tr><td data-label="Question">Who on the client side is driving this decision, and what have they done this month?</td><td data-label="What good looks like">A named Mobilizer, with evidence of action: meetings convened, information shared</td><td data-label="Warning sign">A friendly contact who “will put in a good word”</td></tr><tr><td data-label="Question">Does our deal review record what the client has done, or only the stage we assigned?</td><td data-label="What good looks like">Client actions are the evidence for each stage</td><td data-label="Warning sign">Stage, value and close date only</td></tr><tr><td data-label="Question">How many deals did we decide not to pursue this year, and why?</td><td data-label="What good looks like">A deliberate number, with reasons recorded</td><td data-label="Warning sign">None: everything gets bid</td></tr><tr><td data-label="Question">For our top renewals, have we treated the client as starting a new decision?</td><td data-label="What good looks like">The rebid is run like a new major deal, well before notice periods</td><td data-label="Warning sign">The renewal is left to contract administration</td></tr><tr><td data-label="Question">Where a hyperscaler or sourcing adviser is involved, are they on our map?</td><td data-label="What good looks like">Mapped, with someone accountable for each</td><td data-label="Warning sign">Discovered at the shortlist stage</td></tr></tbody></table></div>
-<p class="note">More than two warning signs suggest the constraint is not seller skill alone. It is how the organisation decides where and when to compete.</p>
-</div>
-</section>
-
-<section class="gate" id="get">
-<div class="wrap">
-<div>
-<h2>Read the full paper</h2>
-<p>Six pages, with sources. Beyond this summary, it covers:</p>
-<ul>
-<li>Why each sales method of the last fifty years stopped working, from the product pitch to the Challenger Sale</li>
-<li>Five shifts that are new in 2026: AI-assisted buyers, self-service, the hyperscaler and adviser ecosystem, sovereignty, and AI-driven deal pricing</li>
-<li>Why indecision, not competition, loses most deals, and what management can do about it</li>
-<li>Four habits of firms that steer their major deals well</li>
-</ul>
-</div>
-<div class="getbox">
-<a class="jump" href="Solution%20Sales%20Isnt%20Dead.pdf">Download the full paper (PDF)</a>
-<p class="small">6 pages. No registration needed.</p>
-<p class="small">Questions or a different view? I’d like to hear it: <a href="mailto:jan.cleeren@sanremo-group.com">jan.cleeren@sanremo-group.com</a></p>
-</div>
-</div>
-</section>
+<section class="part"><div class="wrap">
+<h2 class="argument">By the time the RFP arrives, many of the decisions that determine who will win have already been made.</h2>
+<div class="body">
+<p>For decades, companies have invested in developing their sellers: from product knowledge and solution selling to value selling and more sophisticated approaches to influencing buying decisions.</p>
+<p>But the buying process itself has changed. Clients increasingly develop their requirements independently, supported by AI, sourcing advisers, hyperscalers and internal stakeholders with competing priorities.</p>
+<p>Winning complex enterprise deals requires more than a capable seller. It requires an organisation that knows when to engage, which opportunities to pursue and how to influence a decision while it is still being formed.</p>
+</div></div></section>
+<section class="part light"><div class="wrap">
+<h2>What the paper examines</h2>
+<div class="body"><p>Drawing on my experience of originating, leading and negotiating major outsourcing and technology contracts, this paper examines five commercial challenges.</p></div>
+<div class="topics">
+<div class="topic"><b><span>01</span>The evolution of selling</b>What fifty years of sales methodology tell us about today’s commercial challenges.</div>
+<div class="topic"><b><span>02</span>The changing buyer</b>How AI, independent research and external advisers are reshaping enterprise buying decisions.</div>
+<div class="topic"><b><span>03</span>Early deal shaping</b>Why the ability to influence a buying decision before formal procurement matters.</div>
+<div class="topic"><b><span>04</span>Evidence-based qualification</b>Distinguishing genuine buying momentum from sales activity and seller confidence.</div>
+<div class="topic"><b><span>05</span>Major-deal governance</b>How management can improve the way it selects, steers and reviews strategic pursuits.</div>
+</div></div></section>
+<section class="part" id="get"><div class="wrap">
+<p class="quote">Winning complex deals is an organisational capability, not merely an individual sales skill.</p>
+<div class="body"><p>The paper concludes with six questions commercial leaders can use to assess the effectiveness of their major-deal governance.</p></div>
+<a class="jump" href="Solution%20Sales%20Isnt%20Dead.pdf">↓ &nbsp; Download the full paper (PDF)</a>
+<p class="small">6 pages · No registration required.</p>
+</div></section>
+<section class="part light"><div class="wrap">
+<p class="label">Related research</p>
+<div class="related">
+<div><h3><a href="/insights/commercial-performance-by-design/">Commercial Performance by Design</a></h3>
+<p class="sub">Why successful sales organisations are built, not recruited.</p>
+<p>Building, transforming and leading commercial organisations.</p>
+<a class="more" href="/insights/commercial-performance-by-design/">Read the paper →</a></div>
+<div><h3><a href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Who Pays When the AI Saving Does Not Arrive?</a></h3>
+<p class="sub">IT services providers are signing for AI savings they do not control.</p>
+<p>Pricing, profitability and contractual risk in the AI era.</p>
+<a class="more" href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Read the paper →</a></div>
+</div></div></section>
 </main>
 
 <footer>
@@ -254,5 +216,5 @@ body{font-size:16px}
 </div>
 </footer>
 
-</body>
-</html>
+
+</body></html>

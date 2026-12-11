@@ -118,8 +118,23 @@ table.ba tr.pct td{font-weight:400;color:var(--ink-soft);border-top:1px solid va
 .done.show{display:block}
 .done a.jump{margin:.4rem 0 1rem}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.part.light{background:var(--band)}
+.part h2.argument{font-size:1.6rem;line-height:1.35;max-width:44rem;margin:0 0 1.2rem}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:0 2.25rem;margin-top:1.2rem}
+.topic{border-top:1px solid var(--rule);padding:.95rem 0;font-size:.98rem;line-height:1.55}
+.topic b{display:block;font-weight:600;font-size:1.02rem;margin-bottom:.2rem}
+.topic b span{color:var(--accent);font-size:.82rem;margin-right:.55rem}
+.part p.quote{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.45;font-weight:500;letter-spacing:-.01em;max-width:44rem;margin:0 0 1.5rem;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--accent);text-align:left;-webkit-hyphens:manual;hyphens:manual}
+.part p.small{font-size:.86rem;color:var(--ink-soft);margin:.7rem 0 0;text-align:left}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:2.25rem;margin-top:.4rem}
+.related h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.3rem;font-weight:500;line-height:1.25;letter-spacing:-.01em;margin:0 0 .45rem}
+.related h3 a{border:0}
+.related p{font-size:.93rem;text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important;margin:0 0 .6rem}
+.related p.sub{font-style:italic;color:var(--ink-soft)}
+.related a.more{font-weight:600;font-size:.93rem}
 
 @media (max-width:46rem){
+.topics,.related{grid-template-columns:1fr}
 .part p:not(.label),.part li{text-align:left;-webkit-hyphens:manual;hyphens:manual}
 table.ba{font-size:.8rem;line-height:1.35}
 table.ba th,table.ba td{padding:.55rem .3rem}
@@ -155,109 +170,46 @@ body{font-size:16px}
 <h1>Who Pays When the AI Saving Does Not Arrive?</h1>
 <p class="dek">IT services providers are signing for AI savings they do not control.</p>
 <p class="byline">Jan Cleeren · November 2026 · 13 pages</p>
-<a class="jump" href="SRG_Who_Pays_When_the_AI_Saving_Does_Not_Arrive.pdf">Download the full paper (PDF)</a>
+<a class="jump" href="SRG_Who_Pays_When_the_AI_Saving_Does_Not_Arrive.pdf">↓ &nbsp; Download the full paper (PDF)</a>
 </div>
-
-<section class="part">
-<div class="wrap"><div class="body">
-<p class="label">Executive summary</p>
-<p>AI works. Nearly nine in ten organisations use it, yet only 37% report any effect on profit. Much of what is written about AI tries to explain that gap. This paper asks a different question, the one that matters most to companies that sell IT services: when AI makes the work cheaper, who keeps the gain, and who carries the risk if the gain does not materialise?</p>
-<p>The client takes the gain, and takes it early. In the contracts being signed today, providers commit to AI savings before they have achieved them. In a survey of large companies, buyers expected services delivered with AI to cost 19% less on average, while senior technology leaders put the cost reduction achieved in software development so far at 8%. ISG, which tracks these contracts, wrote in July 2026 that “neither providers nor enterprises have full visibility into how the savings will be achieved”. The two surveys measure different things, but the difference between them is a risk, and it sits with the provider.</p>
-<p>The practice itself is not new. In the large outsourcing contracts I worked on, a price that fell every year was standard commercial practice. The risk was manageable as long as providers knew the baseline and controlled the source of the saving.</p>
-<p>What is new is that the provider no longer controls that source. In application services the saving depends on an AI tool whose cost rises with use, bought from suppliers who guarantee no result and can change their prices. Part of the saving also depends on changes that only the client can make in its own organisation. In infrastructure services, hardware, which became cheaper every year, has become more expensive and can no longer be priced ahead.</p>
-<p>None of this is a reason to refuse such contracts. In my view the providers that learn to price this risk, and to state in the contract who carries it, will win work from those that do not.</p>
-</div></div>
-</section>
-
-<section class="part">
-<div class="wrap">
-<h2>The changing economics of IT services</h2>
+<section class="part"><div class="wrap">
+<h2 class="argument">Even when AI delivers exactly as planned, an IT services provider can end up earning less money.</h2>
 <div class="body">
-<p>AI is not the only change. Some of the developments in the paper come from AI, others from the wider technology market, and they affect different parts of a provider’s business: its costs, its competitive position, its delivery model and what it sells.</p>
-<ul class="points">
-<li><strong>Infrastructure costs.</strong> Clients expect larger yearly price reductions, while hardware and licences have become more expensive. Memory prices more than doubled within twelve months. A forward cost model can no longer assume that each hardware refresh buys more capacity for less money.</li>
-<li><strong>European cloud providers.</strong> Demand for sovereign cloud is growing, but European providers pay more for hardware than the hyperscalers, and a premium for control applies to only part of the market. For the rest, specialisation, scale and the cost of their own operations decide.</li>
-<li><strong>Application services.</strong> AI does not deliver the same gain everywhere. On low-code platforms the result is easiest to commit to. On large legacy systems, a price that assumes a large gain is a risk. In ERP and CRM, AI assistants make the screens less important, and I expect the services built around them to shrink.</li>
-<li><strong>Global delivery.</strong> A token costs the same in every country, and a developer does not. AI changes the economics of offshore and nearshore delivery without removing them, and it moves work from writing to reviewing, which needs experienced engineers who are hard to find.</li>
-<li><strong>Competition from the client.</strong> Earlier productivity gains came from what only the provider had: scale, offshore delivery centres, software factories and its own data centres. AI tools are open to everyone, and the client’s own team is now a competitor.</li>
-<li><strong>Suppliers who guarantee nothing.</strong> AI suppliers charge by use and guarantee no result. Software vendors decide whether AI agents may work inside their applications, and at what cost. Both can change their terms while the provider’s price is fixed for years.</li>
-<li><strong>What a provider sells.</strong> Work sold per day earns less as AI reduces the days. Work sold at a fixed price or per unit lets the provider keep the gain, but it also leaves the provider with the risk. The paper sets out which work fits which model, and when a provider can commit to a result.</li>
-</ul>
-<p>Not everything moves against the provider. AI makes much of the client’s technical backlog economical to address for the first time, and work on integration and on AI agents will grow. The question is which providers can take that work at a margin.</p>
-<p>For a leadership team this changes where a deal is decided. A seller can win the contract, reach the target and keep the planned margin percentage, while the company earns less money and carries more risk. Good sellers remain essential, but they cannot decide this alone. Sales, finance, delivery and the leadership team have to decide together where to compete, what to commit to, and on what terms.</p>
-</div>
-</div>
-</section>
-
-<section class="part">
-<div class="wrap">
-<h2>Even when the plan works, the provider earns less</h2>
-<div class="body"><p>The paper works through one contract: a three-year managed service in data engineering, delivered by a mixed onshore and nearshore team of twelve. The provider uses AI, needs fewer people, and passes the saving on to the client at the same margin of 35%. If everything goes exactly to plan:</p></div>
-<div class="tablewrap">
-<table class="ba">
-<thead><tr><th>Three years</th><th>Before AI</th><th>With AI</th><th>Difference</th></tr></thead>
-<tbody>
-<tr><td data-label="Three years">Cost to deliver</td><td data-label="Before AI">€2.70 million</td><td data-label="With AI">€2.56 million</td><td data-label="Difference">−€142,000</td></tr>
-<tr><td data-label="Three years">Price to the client</td><td data-label="Before AI">€4.15 million</td><td data-label="With AI">€3.93 million</td><td data-label="Difference">−€219,000</td></tr>
-<tr class="sum"><td data-label="Three years">Gross profit</td><td data-label="Before AI">€1.45 million</td><td data-label="With AI">€1.38 million</td><td data-label="Difference">−€77,000</td></tr>
-<tr class="pct"><td data-label="Three years">Margin</td><td data-label="Before AI">35%</td><td data-label="With AI">35%</td><td data-label="Difference">unchanged</td></tr>
-</tbody>
-</table>
-</div>
-<div class="body"><p>The provider keeps its 35%, but 35% of a lower price is less money. So the client pays €219,000 less, of which only €142,000 was saved. The other €77,000 comes out of the provider’s gross profit, and the provider is the one who carries the risk.</p>
-<p>If the productivity gain stays at today’s measured level and the price of AI rises by 30% a year, the margin falls from 35% to 25%. If the provider gives the 19% reduction that buyers expect, its margin falls to 24% when the plan is met, and to 12% when it is not.</p>
-<p>The example is an illustration, not a forecast. It makes one point: before it gives the price reduction, a provider needs an agreed way to share the gain, and the risk, with its client. The paper shows the full calculation with four outcomes, and three ways to share the gain.</p></div>
-</div>
-</section>
-
-<section class="part">
-<div class="wrap">
-<h2>Five questions before an AI saving goes into a price</h2>
-<div class="body"><p>A global provider has a formal deal review for this. In many mid-sized firms the review is lighter, although they now sign the same kind of commitment. Answer these questions for your largest contracts and for the bids you have open today.</p></div>
-<div class="tablewrap"><table><thead><tr><th>Question</th><th>A good answer</th><th>Warning sign</th></tr></thead><tbody>
-<tr><td data-label="Question">Which of our contracts already contain an AI saving that we have not yet achieved?</td><td data-label="A good answer">A list, with the amount per contract and the date by which it must be achieved</td><td data-label="Warning sign">Nobody has such a list</td></tr>
-<tr><td data-label="Question">Who approved that figure before the client saw it?</td><td data-label="A good answer">Finance and delivery, in a documented review</td><td data-label="Warning sign">The saving was added to reach the winning price, and nobody in delivery has signed for it</td></tr>
-<tr><td data-label="Question">What is the baseline, and how will the result be tested?</td><td data-label="A good answer">A measurement of today’s cost and quality, and written acceptance criteria, both agreed with the client</td><td data-label="Warning sign">The gain is measured by asking users for their impression</td></tr>
-<tr><td data-label="Question">What does the AI cost us on this contract, and who is responsible for that cost?</td><td data-label="A good answer">The cost is tracked every month against a spending limit, and one person is responsible for it</td><td data-label="Warning sign">The AI bill is paid centrally, and nobody knows which part of it belongs to this contract</td></tr>
-<tr><td data-label="Question">What happens when the price of AI, the price of hardware or the rules of a software vendor change?</td><td data-label="A good answer">The contract states the assumptions behind the price, and how and when the price is reviewed</td><td data-label="Warning sign">The price was built on today’s costs, and the contract is silent on what happens if they change</td></tr>
-</tbody></table></div>
-<p class="note">Each warning sign marks a place where a firm carries AI risk without being paid for it.</p>
-</div>
-</section>
-
-<section class="gate" id="get">
-<div class="wrap">
-<div>
-<h2>Read the full paper</h2>
-<p>Thirteen pages and 59 sources, read against my own experience of negotiating large outsourcing and complex services contracts. Beyond this summary, it covers:</p>
-<ul>
-<li>Why signing for savings in advance is not new, the three conditions under which that risk was manageable, and why part of the saving now depends on changes that only the client can make</li>
-<li>Infrastructure: contracted price reductions that have doubled while hardware and licences become more expensive, and what that does to forward costing</li>
-<li>Why a European cloud provider cannot rely on a premium for control alone, and where AI matters most for it</li>
-<li>Applications: what AI does to a provider’s margin on a three-year managed service, why low-code comes first and legacy last, and what changes when users no longer need the screens of their business applications</li>
-<li>Why a token costs the same in every country and a developer does not, and what that means for offshore and nearshore delivery</li>
-<li>What a provider can commit to, and why no AI supplier stands behind that commitment</li>
-<li>How AI suppliers are financed, and why a provider cannot assume that today’s AI prices will hold for the length of its contract</li>
-<li>An appendix that compares what seven sources found on AI results, and what each figure measures</li>
-</ul>
-</div>
-<div class="getbox">
-<a class="jump" href="SRG_Who_Pays_When_the_AI_Saving_Does_Not_Arrive.pdf">Download the full paper (PDF)</a>
-<p class="small">13 pages. No registration needed.</p>
-<p class="small">Questions or a different view? I’d like to hear it. Use the contact details on the <a href="/#contact">home page</a>.</p>
-</div>
-</div>
-</section>
-
-<section class="part">
-<div class="wrap"><div class="body">
+<p>In the large outsourcing contracts I negotiated, committing to future productivity improvements was standard commercial practice. The provider invested in technology, automation and global delivery, and shared the resulting savings with its clients.</p>
+<p>What made that model commercially viable was the provider’s ability to control the investments and the sources of productivity improvement.</p>
+<p>AI changes that equation.</p>
+<p>Providers are increasingly committing to savings that depend on technologies they do not control, suppliers that guarantee no financial outcome and organisational changes that only their clients can make.</p>
+<p>The implications extend far beyond technology. They affect revenue, profitability, pricing, commercial risk and the sustainability of existing business models.</p>
+</div></div></section>
+<section class="part light"><div class="wrap">
+<h2>What the paper examines</h2>
+<div class="body"><p>Drawing on my experience of negotiating complex IT services contracts, supported by 59 sources, this paper examines six commercial challenges.</p></div>
+<div class="topics">
+<div class="topic"><b><span>01</span>Pricing and profitability</b>Why maintaining a margin percentage does not necessarily protect gross profit.</div>
+<div class="topic"><b><span>02</span>Infrastructure economics</b>What rising hardware and software costs mean for long-term contractual commitments.</div>
+<div class="topic"><b><span>03</span>Application services</b>Where AI productivity gains can realistically be translated into commercial commitments.</div>
+<div class="topic"><b><span>04</span>Global delivery models</b>How AI changes the economics of offshore and nearshore delivery.</div>
+<div class="topic"><b><span>05</span>Competitive positioning</b>What happens when the client gains access to the same productivity tools as the provider.</div>
+<div class="topic"><b><span>06</span>Contractual risk</b>How providers can structure commercial agreements around savings they do not entirely control.</div>
+</div></div></section>
+<section class="part" id="get"><div class="wrap">
+<p class="quote">Winning a contract and protecting its economic value are two very different commercial achievements.</p>
+<div class="body"><p>The paper includes a detailed financial model of a three-year managed services contract, alternative AI productivity and cost scenarios, and five questions management teams should answer before committing to AI-driven savings.</p></div>
+<a class="jump" href="SRG_Who_Pays_When_the_AI_Saving_Does_Not_Arrive.pdf">↓ &nbsp; Download the full paper (PDF)</a>
+<p class="small">13 pages · 59 sources · No registration required.</p>
+</div></section>
+<section class="part light"><div class="wrap">
 <p class="label">Related research</p>
-<h2 class="rel"><a href="/insights/solution-sales-isnt-dead/">Solution Sales Isn’t Dead. It’s Just Not Enough.</a></h2>
-<p class="relsub">Seller skill no longer wins major deals on its own.</p>
-<p>How buying decisions in IT services have changed, from fifty years of selling methods to buyers who now research with AI and decide with procurement, advisers and hyperscalers in the room, and what management teams must change in how they choose, pursue and review major deals. Read together, the two papers cover how a provider wins business, and whether the business it wins is worth having.</p>
-<p><a class="more" href="/insights/solution-sales-isnt-dead/">Read the paper</a></p>
-</div></div>
-</section>
+<div class="related">
+<div><h3><a href="/insights/commercial-performance-by-design/">Commercial Performance by Design</a></h3>
+<p class="sub">Why successful sales organisations are built, not recruited.</p>
+<p>Building, transforming and leading commercial organisations.</p>
+<a class="more" href="/insights/commercial-performance-by-design/">Read the paper →</a></div>
+<div><h3><a href="/insights/solution-sales-isnt-dead/">Solution Sales Isn’t Dead. It’s Just Not Enough.</a></h3>
+<p class="sub">Seller skill no longer wins major deals on its own.</p>
+<p>How commercial leaders need to shape, pursue and govern major deals.</p>
+<a class="more" href="/insights/solution-sales-isnt-dead/">Read the paper →</a></div>
+</div></div></section>
 </main>
 
 <footer>
