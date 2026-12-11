@@ -119,6 +119,14 @@ table.ba tr.pct td{font-weight:400;color:var(--ink-soft);border-top:1px solid va
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .part p.closing{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.4rem;line-height:1.35;font-weight:500;letter-spacing:-.01em;max-width:38rem;margin:2rem 0 0;padding-left:1.1rem;border-left:3px solid var(--accent);text-align:left;-webkit-hyphens:manual;hyphens:manual}
 .part .rel2{margin-top:2.2rem}
+.part p.lead{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.38;font-weight:500;letter-spacing:-.012em;max-width:40rem;margin:0 0 1.4rem;text-align:left;-webkit-hyphens:manual;hyphens:manual}
+.resp{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 1.75rem;margin:1.6rem 0 .4rem;max-width:56rem}
+.resp div{border-top:2px solid var(--ink);padding-top:.8rem}
+.resp span{display:block;font-size:.92rem;font-weight:600;color:var(--accent);margin-bottom:.4rem}
+.resp p{margin:0;font-size:1rem;line-height:1.5;text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}
+.gate .wrap.invite{grid-template-columns:1.5fr 1fr;align-items:center}
+.gate p.closing{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.35;font-weight:500;letter-spacing:-.012em;margin:0;padding-left:1.1rem;border-left:3px solid var(--accent)}
+@media (max-width:46rem){.resp{grid-template-columns:1fr;gap:1.2rem}.gate .wrap.invite{grid-template-columns:1fr}}
 
 @media (max-width:46rem){
 .part p:not(.label),.part li{text-align:left;-webkit-hyphens:manual;hyphens:manual}
@@ -161,70 +169,32 @@ body{font-size:16px}
 
 <section class="part">
 <div class="wrap"><div class="body">
-<p class="label">Executive summary</p>
-<p>In my first months at Oracle, in the early 2000s, I heard Larry Ellison take questions from the audience at a conference in Amsterdam. Someone asked about human capital. He described how Oracle recruited the best engineering graduates from MIT and other leading universities. About sellers he said that you cannot know in advance who will be good at it, so you hire them, try them, and if they don’t deliver fire them.</p>
-<p>More than twenty-five years later, I see it as a fair representation of how many chief executives, and many functions outside sales, still think about selling. Engineering is treated as a professional discipline that can be taught, developed and managed. Selling is treated as an individual talent discovered by trial and error.</p>
-<p>When commercial performance disappoints, management questions the quality of its sellers. It rarely applies the same scrutiny to the offering, the choice of markets and clients, the sales methodology, the training and coaching, or the compensation model.</p>
-<p>For a long time, many IT services companies could afford this approach. Growth came from existing client relationships, contract renewals, expanding demand for technical resources and the personal networks of founders and senior executives.</p>
-<p>AI is exposing the limitations of that model. The offering, the economics of delivery, the competitive landscape and, in many cases, the buyer are changing. A commercial organisation accustomed to selling capacity to an IT department is not necessarily equipped to sell responsibility for a business outcome to a CFO.</p>
-<p>The question is whether management knows how to develop that capability.</p>
+<p class="lead">When commercial performance disappoints, management questions the quality of its sellers. It rarely applies the same scrutiny to the offering, the choice of markets and clients, the sales methodology, the training and coaching, or the compensation model.</p>
+<p>Before holding its sellers accountable for commercial performance, management needs to hold itself accountable for the commercial system in which those sellers operate.</p>
+<p>AI makes that management responsibility more urgent, not fundamentally different.</p>
 </div></div>
 </section>
 
 <section class="part">
 <div class="wrap">
-<h2>Where management decides commercial performance</h2>
-<div class="body">
-<p>Before holding its sellers accountable for commercial performance, management needs to hold itself accountable for the commercial system in which those sellers operate. The paper looks at six parts of that system.</p>
-<ul class="points">
-<li><strong>Readiness to scale.</strong> Having a technical capability does not mean having a marketable offering. Recruiting more sellers before establishing a repeatable way of winning business does not solve the problem. It simply increases the cost of discovering it.</li>
-<li><strong>Credibility.</strong> A client who buys a project or a service wants confidence that it will be delivered on time and within budget. A seller of complex IT services must be able to sell the company’s ability to execute, not just its ability to solve a problem.</li>
-<li><strong>Method and coaching.</strong> A weekly pipeline review is not a coaching session. With an established methodology and active coaching, a company should not need to wait nine months to discover whether it hired the wrong person.</li>
-<li><strong>The organisation around the seller.</strong> Marketing, bid management, solution design, delivery, finance and legal all have a role in winning business. An internally compliant proposal is not necessarily a competitive proposal.</li>
-<li><strong>Sales motions.</strong> Protecting an existing outsourcing contract, developing a new market and originating a major transformation deal are fundamentally different commercial activities. The new offerings management considers strategically important often receive the least attention precisely because they are the most difficult to sell.</li>
-<li><strong>Compensation.</strong> If sellers are still rewarded predominantly on revenue, regardless of where that revenue comes from or how profitable it is, very little will change. Before questioning why sellers are not executing the new strategy, management should ask whether it is still paying them to execute the old one.</li>
-</ul>
+<h2>Six commercial responsibilities</h2>
+<div class="resp">
+<div><span>Readiness to scale</span><p>Having a technical capability does not mean having a marketable offering.</p></div>
+<div><span>Credibility</span><p>A seller of complex IT services must be able to sell the company’s ability to execute, not just its ability to solve a problem.</p></div>
+<div><span>Method and coaching</span><p>A weekly pipeline review is not a coaching session.</p></div>
+<div><span>The organisation around the seller</span><p>An internally compliant proposal is not necessarily a competitive proposal.</p></div>
+<div><span>Sales motions</span><p>A seller who excels at one does not necessarily excel at another.</p></div>
+<div><span>Compensation</span><p>A compensation plan should reflect what the company wants to achieve, not simply reward what it has historically sold.</p></div>
 </div>
-</div>
-</section>
-
-<section class="part">
-<div class="wrap">
-<h2>Seven questions for a management team</h2>
-<div class="body"><p>I would ask any management team embarking on a commercial transformation seven questions.</p></div>
-<div class="tablewrap"><table><thead><tr><th>Management question</th><th>What management needs to establish</th></tr></thead><tbody>
-<tr><td data-label="Management question">Are we ready to scale?</td><td data-label="What management needs to establish">A commercially validated offering and a repeatable way of winning</td></tr>
-<tr><td data-label="Management question">Can our sellers establish buyer confidence?</td><td data-label="What management needs to establish">A credible understanding of the company’s ability to execute</td></tr>
-<tr><td data-label="Management question">Do we have a sales method?</td><td data-label="What management needs to establish">A defined and teachable approach to winning business</td></tr>
-<tr><td data-label="Management question">Are we developing our sellers or merely measuring them?</td><td data-label="What management needs to establish">Active coaching and evidence-based performance assessment</td></tr>
-<tr><td data-label="Management question">Is the organisation helping its sellers win?</td><td data-label="What management needs to establish">Commercial alignment across supporting functions</td></tr>
-<tr><td data-label="Management question">Have we designed the right sales motions?</td><td data-label="What management needs to establish">People and resources aligned with the portfolio and growth strategy</td></tr>
-<tr><td data-label="Management question">Are we paying sellers to execute the new strategy?</td><td data-label="What management needs to establish">Compensation aligned with strategic priorities</td></tr>
-</tbody></table></div>
-<p class="note">None of this absolves sellers of individual accountability. It makes that accountability meaningful.</p>
-<p class="closing">Successful sales organisations are built, not recruited. Commercial performance is achieved by design, not by trial and error.</p>
 </div>
 </section>
 
 <section class="gate" id="get">
-<div class="wrap">
-<div>
-<h2>Read the full paper</h2>
-<p>Six pages, written from my own experience in senior commercial roles. Beyond this summary, it covers:</p>
-<ul>
-<li>Five things management needs to establish before it invests in sales capacity</li>
-<li>Selling credibility, not just capability: what a seller needs to know to give a buyer confidence in delivery</li>
-<li>What my first manager taught me about sales instinct and evidence</li>
-<li>What a letter of intent showed about an opportunity a seller was confident of winning</li>
-<li>What happened when a bid team ignored a seller’s executive summary</li>
-<li>Five sales motions, and why a seller who excels at one does not necessarily excel at another</li>
-<li>How a compensation plan changed as a company’s priorities moved from growth to profitability to cash flow</li>
-</ul>
-</div>
+<div class="wrap invite">
+<p class="closing">Successful sales organisations are built, not recruited. Commercial performance is achieved by design, not by trial and error.</p>
 <div class="getbox">
 <a class="jump" href="SRG_Commercial_Performance_by_Design.pdf">Download the full paper (PDF)</a>
 <p class="small">6 pages. No registration needed.</p>
-<p class="small">Questions or a different view? I’d like to hear it. Use the contact details on the <a href="/#contact">home page</a>.</p>
 </div>
 </div>
 </section>
@@ -234,12 +204,8 @@ body{font-size:16px}
 <p class="label">Related research</p>
 <h2 class="rel"><a href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Who Pays When the AI Saving Does Not Arrive?</a></h2>
 <p class="relsub">IT services providers are signing for AI savings they do not control.</p>
-<p>What that does to price, margin and contract, with a worked example and five questions for a management team.</p>
-<p><a class="more" href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Read the paper</a></p>
 <h2 class="rel rel2"><a href="/insights/solution-sales-isnt-dead/">Solution Sales Isn’t Dead. It’s Just Not Enough.</a></h2>
 <p class="relsub">Seller skill no longer wins major deals on its own.</p>
-<p>How buying decisions in IT services have changed, and what management teams must change in how they choose, pursue and review major deals.</p>
-<p><a class="more" href="/insights/solution-sales-isnt-dead/">Read the paper</a></p>
 </div></div>
 </section>
 </main>
