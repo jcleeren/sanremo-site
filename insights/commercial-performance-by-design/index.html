@@ -117,18 +117,23 @@ table.ba tr.pct td{font-weight:400;color:var(--ink-soft);border-top:1px solid va
 .done.show{display:block}
 .done a.jump{margin:.4rem 0 1rem}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.part p.closing{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.4rem;line-height:1.35;font-weight:500;letter-spacing:-.01em;max-width:38rem;margin:2rem 0 0;padding-left:1.1rem;border-left:3px solid var(--accent);text-align:left;-webkit-hyphens:manual;hyphens:manual}
-.part .rel2{margin-top:2.2rem}
-.part p.lead{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.38;font-weight:500;letter-spacing:-.012em;max-width:40rem;margin:0 0 1.4rem;text-align:left;-webkit-hyphens:manual;hyphens:manual}
-.resp{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 1.75rem;margin:1.6rem 0 .4rem;max-width:56rem}
-.resp div{border-top:2px solid var(--ink);padding-top:.8rem}
-.resp span{display:block;font-size:.92rem;font-weight:600;color:var(--accent);margin-bottom:.4rem}
-.resp p{margin:0;font-size:1rem;line-height:1.5;text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}
-.gate .wrap.invite{grid-template-columns:1.5fr 1fr;align-items:center}
-.gate p.closing{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.35;font-weight:500;letter-spacing:-.012em;margin:0;padding-left:1.1rem;border-left:3px solid var(--accent)}
-@media (max-width:46rem){.resp{grid-template-columns:1fr;gap:1.2rem}.gate .wrap.invite{grid-template-columns:1fr}}
+.part.light{background:var(--band)}
+.part h2.argument{font-size:1.6rem;line-height:1.35;max-width:44rem;margin:0 0 1.2rem}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:0 2.25rem;margin-top:1.2rem}
+.topic{border-top:1px solid var(--rule);padding:.95rem 0;font-size:.98rem;line-height:1.55}
+.topic b{display:block;font-weight:600;font-size:1.02rem;margin-bottom:.2rem}
+.topic b span{color:var(--accent);font-size:.82rem;margin-right:.55rem}
+.part p.quote{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.5rem;line-height:1.45;font-weight:500;letter-spacing:-.01em;max-width:44rem;margin:0 0 1.5rem;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--accent);text-align:left;-webkit-hyphens:manual;hyphens:manual}
+.part p.small{font-size:.86rem;color:var(--ink-soft);margin:.7rem 0 0;text-align:left}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:2.25rem;margin-top:.4rem}
+.related h3{font-family:"IBM Plex Serif",Georgia,serif;font-size:1.3rem;font-weight:500;line-height:1.25;letter-spacing:-.01em;margin:0 0 .45rem}
+.related h3 a{border:0}
+.related p{font-size:.93rem;text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important;margin:0 0 .6rem}
+.related p.sub{font-style:italic;color:var(--ink-soft)}
+.related a.more{font-weight:600;font-size:.93rem}
 
 @media (max-width:46rem){
+.topics,.related{grid-template-columns:1fr}
 .part p:not(.label),.part li{text-align:left;-webkit-hyphens:manual;hyphens:manual}
 table.ba{font-size:.8rem;line-height:1.35}
 table.ba th,table.ba td{padding:.55rem .3rem}
@@ -164,49 +169,62 @@ body{font-size:16px}
 <h1>Commercial Performance by Design</h1>
 <p class="dek">Why successful sales organisations are built, not recruited.</p>
 <p class="byline">Jan Cleeren · December 2026 · 6 pages</p>
-<a class="jump" href="SRG_Commercial_Performance_by_Design.pdf">Download the full paper (PDF)</a>
+<a class="jump" href="SRG_Commercial_Performance_by_Design.pdf">↓ &nbsp; Download the full paper (PDF)</a>
 </div>
-
-<section class="part">
-<div class="wrap"><div class="body">
-<p class="lead">When commercial performance disappoints, management questions the quality of its sellers. It rarely applies the same scrutiny to the offering, the choice of markets and clients, the sales methodology, the training and coaching, or the compensation model.</p>
-<p>Before holding its sellers accountable for commercial performance, management needs to hold itself accountable for the commercial system in which those sellers operate.</p>
-<p>AI makes that management responsibility more urgent, not fundamentally different.</p>
-</div></div>
-</section>
 
 <section class="part">
 <div class="wrap">
-<h2>Six commercial responsibilities</h2>
-<div class="resp">
-<div><span>Readiness to scale</span><p>Having a technical capability does not mean having a marketable offering.</p></div>
-<div><span>Credibility</span><p>A seller of complex IT services must be able to sell the company’s ability to execute, not just its ability to solve a problem.</p></div>
-<div><span>Method and coaching</span><p>A weekly pipeline review is not a coaching session.</p></div>
-<div><span>The organisation around the seller</span><p>An internally compliant proposal is not necessarily a competitive proposal.</p></div>
-<div><span>Sales motions</span><p>A seller who excels at one does not necessarily excel at another.</p></div>
-<div><span>Compensation</span><p>A compensation plan should reflect what the company wants to achieve, not simply reward what it has historically sold.</p></div>
+<h2 class="argument">When commercial performance disappoints, management often questions the quality of its sellers. But who designed the commercial system in which they operate?</h2>
+<div class="body">
+<p>More than twenty years ago, as a newly recruited seller at Oracle, I heard Larry Ellison explain his approach to recruiting sales talent: hire them, and those who do not deliver you fire.</p>
+<p>Much of what I have experienced since then has convinced me that successful sales organisations are built very differently.</p>
+<p>AI makes this management challenge increasingly urgent. IT services companies are transforming their offerings, delivery models and commercial economics. Yet many continue to develop, manage and reward their sellers in much the same way as before.</p>
 </div>
 </div>
 </section>
 
-<section class="gate" id="get">
-<div class="wrap invite">
-<p class="closing">Successful sales organisations are built, not recruited. Commercial performance is achieved by design, not by trial and error.</p>
-<div class="getbox">
-<a class="jump" href="SRG_Commercial_Performance_by_Design.pdf">Download the full paper (PDF)</a>
-<p class="small">6 pages. No registration needed.</p>
+<section class="part light">
+<div class="wrap">
+<h2>Six responsibilities of commercial leadership</h2>
+<div class="body"><p>Drawing on my own experience at Oracle, EDS and other IT services organisations, this paper examines what management needs to get right.</p></div>
+<div class="topics">
+<div class="topic"><b><span>01</span>Commercial viability</b>Validate the offering before investing in sales capacity.</div>
+<div class="topic"><b><span>02</span>Buyer confidence</b>Equip sellers to establish credibility in the company’s ability to execute.</div>
+<div class="topic"><b><span>03</span>Sales discipline</b>Develop natural talent through methodology, training and coaching.</div>
+<div class="topic"><b><span>04</span>Organisational alignment</b>Ensure the entire organisation contributes to winning business.</div>
+<div class="topic"><b><span>05</span>Sales organisation design</b>Align sales motions with the portfolio and growth strategy.</div>
+<div class="topic"><b><span>06</span>Compensation</b>Use sales incentives to execute corporate strategy.</div>
 </div>
 </div>
 </section>
 
-<section class="part">
-<div class="wrap"><div class="body">
+<section class="part" id="get">
+<div class="wrap">
+<p class="quote">Before holding sellers accountable for commercial performance, management needs to hold itself accountable for the commercial system in which those sellers operate.</p>
+<div class="body"><p>The paper concludes with seven questions CEOs and commercial leaders can use to assess their own organisations.</p></div>
+<a class="jump" href="SRG_Commercial_Performance_by_Design.pdf">↓ &nbsp; Download the full paper (PDF)</a>
+<p class="small">6 pages · No registration required.</p>
+</div>
+</section>
+
+<section class="part light">
+<div class="wrap">
 <p class="label">Related research</p>
-<h2 class="rel"><a href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Who Pays When the AI Saving Does Not Arrive?</a></h2>
-<p class="relsub">IT services providers are signing for AI savings they do not control.</p>
-<h2 class="rel rel2"><a href="/insights/solution-sales-isnt-dead/">Solution Sales Isn’t Dead. It’s Just Not Enough.</a></h2>
-<p class="relsub">Seller skill no longer wins major deals on its own.</p>
-</div></div>
+<div class="related">
+<div>
+<h3><a href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Who Pays When the AI Saving Does Not Arrive?</a></h3>
+<p class="sub">IT services providers are signing for AI savings they do not control.</p>
+<p>Pricing, profitability and contractual risk in the AI era.</p>
+<a class="more" href="/insights/who-pays-when-the-ai-saving-does-not-arrive/">Read the paper →</a>
+</div>
+<div>
+<h3><a href="/insights/solution-sales-isnt-dead/">Solution Sales Isn’t Dead. It’s Just Not Enough.</a></h3>
+<p class="sub">Seller skill no longer wins major deals on its own.</p>
+<p>How commercial leaders need to shape, pursue and govern major deals.</p>
+<a class="more" href="/insights/solution-sales-isnt-dead/">Read the paper →</a>
+</div>
+</div>
+</div>
 </section>
 </main>
 
